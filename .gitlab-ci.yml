@@ -1,0 +1,23 @@
+image: alpine:latest
+
+stages:
+  - deploy
+
+stage-deploy:
+  stage: deploy
+  only:
+    - main
+  environment:
+    name: staging
+    url: https://gather-cms.heizoelscout.com/
+  when: always
+  before_script:
+    - 'command -v ssh-agent >/dev/null || ( apk add --update openssh )' 
+    - eval $(ssh-agent -s)
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - ssh-keyscan -p $PORT $HOST >> ~/.ssh/known_hosts
+    - chmod 644 ~/.ssh/known_hosts
+  script:
+    - ssh -p $PORT $SSH_USER@$HOST "cd /home/heizoelscom/gather-cms.heizoelscout.com && git pull"

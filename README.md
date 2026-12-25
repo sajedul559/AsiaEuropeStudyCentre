@@ -1,6 +1,6 @@
-# Gather CMS
+# AESC CMS
 
-Gather CMS 
+AsiaEuropeStudyCentre CMS 
 
 ## Description
 
@@ -21,13 +21,13 @@ To set up this project locally, follow these steps:
 1. Clone the repository:
 
     ```bash
-    git clone git@gitlab.com:itclanbd-developers/md-tajul-islam/gather-cms.git
+    git@github.com:sajedul559/AsiaEuropeStudyCentre.git
     ```
 
 2. Navigate into the project directory:
 
     ```bash
-    cd gather-cms
+    cd AsiaEuropeStudyCentre
     ```
 
 3. Install PHP dependencies using Composer:
@@ -64,7 +64,7 @@ To set up this project locally, follow these steps:
     ```
 
     ```bash
-    php artisan passport:client --personal --name="gather-cms"
+    php artisan passport:client --personal --name="AsiaEuropeStudyCentre-cms"
     ```
 
 10. Compile front-end assets:
