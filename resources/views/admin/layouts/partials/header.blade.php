@@ -2,7 +2,7 @@
     <div class="navbar-header">
         <div class="d-flex">
             <!-- LOGO -->
-            <div class="navbar-brand-box">
+            <div class="navbar-brand-box" style="background-color: #ededed">
                 <a href="{{ route('dashboard') }}" class="logo logo-dark">
                                 <span class="logo-sm">
                                     <img src="{{ getStorageImage(config('settings.small_site_logo'),false,'logo') }}" alt="" height="22">
@@ -17,7 +17,7 @@
                                     <img src="{{ getStorageImage(config('settings.small_site_logo'),false,'logo') }}" alt="" height="22">
                                 </span>
                     <span class="logo-lg">
-                                    <img src="{{ getStorageImage(config('settings.site_logo'),false,'wide_logo') }}" class="w-100 object-fit-contain" alt="" height="50">
+                                    <img src="{{ getStorageImage(config('settings.site_logo'),false,'wide_logo') }}" class="w-100 object-fit-contain" alt="" height="70">
                                 </span>
                 </a>
             </div>

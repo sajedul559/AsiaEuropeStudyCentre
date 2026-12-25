@@ -9,12 +9,12 @@
                     <div class="col-xl-5"><img src="{{ asset('assets') }}/frontend/img/about-2.png" class="img-fluid w-100"
                             alt="Study materials and planning"></div>
                     <div class="col-xl-7">
-                        <h2 class="sub-title pe-3">About Asia Europe Study Center</h2>
+                        <h2 class="sub-title pe-3">About Asia Europe Study Centre</h2>
                         <h2 class="display-5 mb-4">Helping You Make Informed Study Choices</h2>
                         <p class="mb-4">Planning an international education involves more than choosing a destination.
                             Students need to compare programs, understand entry requirements, prepare application
                             materials, and plan for the transition to a new country.</p>
-                        <p class="mb-4">Asia Europe Study Center provides guidance through these decisions. We encourage
+                        <p class="mb-4">Asia Europe Study Centre provides guidance through these decisions. We encourage
                             students to check current course, admission, fee, and visa information with universities and
                             official authorities before making commitments.</p><a href="{{ route('frontend.service') }}"
                             class="btn btn-primary border-secondary rounded-pill py-3 px-5">Explore Student Services</a>

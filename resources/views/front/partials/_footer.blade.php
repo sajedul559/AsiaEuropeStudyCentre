@@ -2,7 +2,7 @@
         <div class="container py-4">
             <div class="row g-4">
                 <div class="col-md-6 col-xl-3">
-                    <h4 class="text-secondary mb-3">Asia Europe Study Center</h4>
+                    <h4 class="text-secondary mb-3">Asia Europe Study Centre</h4>
                     <p>Guidance for students exploring education opportunities in Europe.</p>
                     <h5 class="text-secondary mb-2">Follow Us</h5>
                     <nav class="social-links d-flex flex-wrap gap-2" aria-label="Social media">
@@ -45,7 +45,7 @@
     </footer>
     <div class="container-fluid copyright py-4">
         <div class="container text-center"><span class="text-white"><i class="fas fa-copyright text-light me-2"></i>Asia
-                Europe Study Center. All rights reserved.</span><span class="text-white ms-3">Designed by <a
+                Europe Study Centre. All rights reserved.</span><span class="text-white ms-3">Designed by <a
                     class="border-bottom text-white" href="#">AESC</a></span></div>
     </div>
     <a href="#" class="btn btn-primary btn-lg-square back-to-top" aria-label="Back to top"><i

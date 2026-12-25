@@ -7,10 +7,10 @@
                 <div class="col-xl-5"><img src="{{ asset('assets') }}/frontend/img/about-2.png" class="img-fluid w-100"
                         alt="Books and materials for study planning"></div>
                 <div class="col-xl-7">
-                    <h5 class="sub-title pe-3">About Asia Europe Study Center</h5>
+                    <h5 class="sub-title pe-3">About Asia Europe Study Centre</h5>
                     <h2 class="display-5 mb-4">Thoughtful Guidance for Studying Abroad</h2>
                     <p class="mb-4">Choosing where and what to study takes research and careful planning. Asia Europe
-                        Study Center helps students explore education options, prepare applications, and understand the
+                        Study Centre helps students explore education options, prepare applications, and understand the
                         practical steps involved in studying overseas.</p>
                     <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i>Course and
                         university research</p>
@@ -156,7 +156,7 @@
             <h2 class="display-5 mb-3">Start With a Conversation</h2>
             <p class="mb-4">Share your study interests and questions to begin planning your next steps.</p><a
                 href="contact.html" class="btn btn-primary border-secondary rounded-pill py-3 px-5">Contact Asia Europe
-                Study Center</a>
+                Study Centre</a>
         </div>
     </section>
 @endsection

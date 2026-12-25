@@ -1,7 +1,7 @@
  <div class="container-fluid nav-bar p-0">
         <nav class="navbar navbar-expand-lg navbar-light bg-white px-4 px-lg-5 py-3 py-lg-0">
             <a href="index.html" class="navbar-brand p-0" aria-label="Asia Europe Study Center home"><img
-                    src="{{ asset('assets') }}/frontend/img/AsiaEurope Study Center Logo.png" class="img-fluid" alt="Asia Europe Study Center"></a>
+                    src="{{ getStorageImage(config('settings.small_site_logo')) }}" class="img-fluid" alt="Asia Europe Study Center"></a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
                 aria-label="Toggle navigation"><span class="fa fa-bars"></span></button>
             <div class="collapse navbar-collapse" id="navbarCollapse">
