@@ -29,12 +29,12 @@ class FrontendController extends Controller
     }
     public function destinations()
     {
-        setPageMeta('Destinations');
+        setPageMeta('Study in Malaysia');
         return view('front.pages.destinations');
     }
     public function planning()
     {
-        setPageMeta('Planning');
+        setPageMeta('Malaysia Study Planning');
         return view('front.pages.planning');
     }
 }

@@ -93,7 +93,7 @@
                         </article>
                     </div>
                 </div>
-                <div class="text-center mt-5"><a href="contact.html"
+                <div class="text-center mt-5"><a href="{{ route('frontend.contact') }}"
                         class="btn btn-primary border-secondary rounded-pill py-3 px-5">Talk to an Advisor</a></div>
             </div>
         </section>

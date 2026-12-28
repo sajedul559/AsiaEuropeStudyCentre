@@ -28,11 +28,11 @@
                     <div class="mt-4">
                         <h3 class="h5 mb-3">Prefer a direct message?</h3>
                         <p class="mb-2"><i class="fas fa-phone-alt text-secondary me-2"
-                                aria-hidden="true"></i><a href="tel:+8801882632239">Call 01882632239</a></p>
+                                aria-hidden="true"></i><a href="tel:+8801830-287172"> 01830-287172</a></p>
                         <p class="mb-2"><i class="fas fa-envelope text-secondary me-2"
-                                aria-hidden="true"></i><a href="mailto:asiaeuropestudycentre@gmail.com">Email us</a></p>
+                                aria-hidden="true"></i><a href="mailto:asiaeuropestudycentre@gmail.com">asiaeuropestudycentre@gmail.com</a></p>
                         <p class="mb-0"><i class="fab fa-whatsapp text-secondary me-2"
-                                aria-hidden="true"></i><a href="https://wa.me/8801882632239"
+                                aria-hidden="true"></i><a href="https://wa.me/8801830-287172"
                                 target="_blank" rel="noopener noreferrer">Message us on WhatsApp</a></p>
                     </div>
                 </div>
@@ -60,14 +60,9 @@
                             <div class="col-md-6">
                                 <div class="form-floating">
                                     <select class="form-select" id="country" name="country" required>
-                                        <option value="" selected disabled>Select a country</option>
-                                        <option value="Germany">Germany</option>
-                                        <option value="France">France</option>
-                                        <option value="Italy">Italy</option>
-                                        <option value="Netherlands">Netherlands</option>
-                                        <option value="Other">Other</option>
+                                        <option value="Malaysia" selected>Malaysia</option>
                                     </select>
-                                    <label for="country">Country</label>
+                                    <label for="country">Study Destination</label>
                                 </div>
                             </div>
                             <div class="col-md-6">

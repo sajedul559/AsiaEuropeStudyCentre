@@ -17,7 +17,7 @@
                     <p class="text-primary h6 mb-3"><i class="fa fa-check-circle text-secondary me-2"></i>Application
                         and document guidance</p>
                     <p class="text-primary h6 mb-4"><i class="fa fa-check-circle text-secondary me-2"></i>Visa and
-                        pre-departure planning</p><a href="about.html"
+                        pre-departure planning</p><a href="{{ route('frontend.about') }}"
                         class="btn btn-primary border-secondary rounded-pill py-3 px-5">About Our Approach</a>
                 </div>
             </div>
@@ -79,36 +79,43 @@
             </div>
         </div>
     </section>
+   
     <section class="container-fluid py-5">
         <div class="container">
             <div class="section-title text-center mb-5">
                 <div class="sub-style">
-                    <h5 class="sub-title text-primary px-3">Explore Study Destinations</h5>
+                    <h5 class="sub-title text-primary px-3">Explore Study in Malaysia</h5>
                 </div>
-                <h2 class="display-5 mb-4">Consider Your Options in Europe</h2>
-                <p class="mb-0">Program availability, teaching language, tuition, and admission criteria vary. Confirm
-                    current details with each university and official source.</p>
+                <h2 class="display-5 mb-4">Find a Campus That Fits Your Plans</h2>
+                <p class="mb-0">
+                    Malaysia offers different campus and lifestyle options across its cities and states.
+                    Compare your course, university, budget, and preferred location before deciding.
+                </p>
             </div>
+
             <div class="row g-4 text-center">
                 <div class="col-6 col-lg-3">
-                    <h3 class="h4">Germany</h3>
-                    <p>Research programs, language requirements, and application routes.</p>
+                    <h3 class="h4">Kuala Lumpur</h3>
+                    <p>Explore city campuses, a diverse student community, and convenient urban living.</p>
                 </div>
                 <div class="col-6 col-lg-3">
-                    <h3 class="h4">France</h3>
-                    <p>Compare institutions, course formats, and entry requirements.</p>
+                    <h3 class="h4">Selangor</h3>
+                    <p>Compare campuses and student living options around the greater Kuala Lumpur area.</p>
                 </div>
                 <div class="col-6 col-lg-3">
-                    <h3 class="h4">Italy</h3>
-                    <p>Review course options, fees, and published application dates.</p>
+                    <h3 class="h4">Penang</h3>
+                    <p>Consider a different campus setting while researching universities and programs in the state.</p>
                 </div>
                 <div class="col-6 col-lg-3">
-                    <h3 class="h4">Netherlands</h3>
-                    <p>Explore available programs and verify details with universities.</p>
+                    <h3 class="h4">Johor</h3>
+                    <p>Explore study options in southern Malaysia and compare campuses by course and location.</p>
                 </div>
             </div>
-            <div class="text-center mt-4"><a href="office.html"
-                    class="btn btn-primary border-secondary rounded-pill py-3 px-5">Explore Destinations</a></div>
+
+            <div class="text-center mt-4">
+                <a href="{{ route('frontend.destinations') }}"
+                    class="btn btn-primary border-secondary rounded-pill py-3 px-5">Explore Study in Malaysia</a>
+            </div>
         </div>
     </section>
     <section class="container-fluid bg-light py-5" aria-labelledby="study-plan-heading">
@@ -147,16 +154,16 @@
                     </article>
                 </div>
             </div>
-            <div class="text-center mt-5"><a href="testimonial.html"
+            <div class="text-center mt-5"><a href="{{ route('frontend.planning') }}"
                     class="btn btn-primary border-secondary rounded-pill py-3 px-5">View Student Planning Guide</a></div>
         </div>
     </section>
-    <section class="container-fluid bg-primary py-5">
+    {{-- <section class="container-fluid bg-primary py-5">
         <div class="container text-center">
             <h2 class="display-5 mb-3">Start With a Conversation</h2>
             <p class="mb-4">Share your study interests and questions to begin planning your next steps.</p><a
                 href="contact.html" class="btn btn-primary border-secondary rounded-pill py-3 px-5">Contact Asia Europe
                 Study Centre</a>
         </div>
-    </section>
+    </section> --}}
 @endsection

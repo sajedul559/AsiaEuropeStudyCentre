@@ -8,7 +8,7 @@
                     <div class="text-primary text-center p-4">
                         <h5 class="text-white font-size-20">Welcome Back !</h5>
                         <p class="text-white mb-4">Sign in to continue to {{ config('settings.site_title') }}.</p>
-                        <a href="{{ url('/') }}" class="logo logo-admin">
+                        <a href="{{ url('/') }}" class="logo logo-admin" style="border-bottom: 2px solid #fc3c0b">
                             <img src="{{ getStorageImage(config('settings.site_logo'),false,'logo') }}" height="24" alt="logo">
                         </a>
                     </div>
@@ -58,7 +58,7 @@
 
             <div class="mt-5 text-center">
                 <p class="mb-0">© {{ date('Y') }}
-                    {{ config('settings.site_title') }}. Crafted with <i class="mdi mdi-heart text-danger"></i> by  <a target="_blank" href="https://itclanbd.com/">{{ config('settings.author', 'ITclan BD') }}</a>. All rights reserved</span></p>
+                    {{ config('settings.site_title') }}. Crafted with <i class="mdi mdi-heart text-danger"></i> by  <a target="_blank" href="https://asiaeuropestudycentre.com/">{{ config('settings.author', 'AESC') }}</a>. All rights reserved</span></p>
             </div>
 
 
