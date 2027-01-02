@@ -18,7 +18,7 @@ class ContactController extends Controller
         'email' => ['required', 'email', 'max:255'],
         'mobile' => ['required', 'string', 'max:50'],
         'country' => ['required', 'string', Rule::in([
-            'Germany', 'France', 'Italy', 'Netherlands', 'Other'
+            'Germany', 'France', 'Italy', 'Malaysia', 'Other'
         ])],
         'intake' => ['required', 'string', Rule::in([
             'Jan - March', 'April - June', 'Jul - Sep', 'Oct - Dec'
